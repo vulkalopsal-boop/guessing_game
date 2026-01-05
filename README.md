@@ -73,7 +73,7 @@ main() - 主程序循环
 MIT License
 
 👨‍💻 作者
-Created with ❤️ 使用 Python
+Created with ❤️ 使用 李雪
 
 🤝 贡献
 欢迎提交 Issue 和 Pull Request！
